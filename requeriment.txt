@@ -1,0 +1,7 @@
+Librería flet == version 0.85.0
+Librería sqlite3 == version 3.49.1
+Librería os detallada == version 10.0.26200
+Librería signal == estándar de Python
+Librería sys == 3.13.3
+Python versión == 3.13.3
+Sistema operativo == Windows 11
